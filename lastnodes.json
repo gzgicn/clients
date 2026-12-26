@@ -352,8 +352,8 @@
     ],
     "clash_nodes": [],
     "subscription_links": [
-      "https://aa.mibei77.com/202612/12.2664bacvr.txt",
-      "https://aa.mibei77.com/202612/1226Clashikm.yaml"
+      "https://aa.mibei77.com/202612/1226Clashikm.yaml",
+      "https://aa.mibei77.com/202612/12.2664bacvr.txt"
     ],
     "v2ray_subscription_links": [
       "https://aa.mibei77.com/202612/12.2664bacvr.txt"
@@ -370,5 +370,5 @@
       "complete_nodes_count": 48
     }
   },
-  "crawl_time": "2026-12-26 16:30:34"
+  "crawl_time": "2026-12-26 17:30:28"
 }
